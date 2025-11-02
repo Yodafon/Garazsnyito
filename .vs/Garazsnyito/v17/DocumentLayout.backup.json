@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Laci\\Documents\\Projects\\Garazsnyito\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3742711F-BD36-4DEC-862C-465BA9315B3D}|Garazsnyito.vcxproj|C:\\Users\\Laci\\Documents\\Projects\\Garazsnyito\\Garazsnyito.ino||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{3742711F-BD36-4DEC-862C-465BA9315B3D}|Garazsnyito.vcxproj|solutionrelative:Garazsnyito.ino||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Garazsnyito.ino",
+              "DocumentMoniker": "C:\\Users\\Laci\\Documents\\Projects\\Garazsnyito\\Garazsnyito.ino",
+              "RelativeDocumentMoniker": "Garazsnyito.ino",
+              "ToolTip": "C:\\Users\\Laci\\Documents\\Projects\\Garazsnyito\\Garazsnyito.ino",
+              "RelativeToolTip": "Garazsnyito.ino",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-09-02T16:23:42.556Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

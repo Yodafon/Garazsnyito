@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Laci\\Documents\\Projects\\Garazsnyito\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3742711F-BD36-4DEC-862C-465BA9315B3D}|Garazsnyito.vcxproj|C:\\Users\\Laci\\Documents\\Projects\\Garazsnyito\\Garazsnyito.ino||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{3742711F-BD36-4DEC-862C-465BA9315B3D}|Garazsnyito.vcxproj|solutionrelative:Garazsnyito.ino||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Garazsnyito.ino",
+              "DocumentMoniker": "C:\\Users\\Laci\\Documents\\Projects\\Garazsnyito\\Garazsnyito.ino",
+              "RelativeDocumentMoniker": "Garazsnyito.ino",
+              "ToolTip": "C:\\Users\\Laci\\Documents\\Projects\\Garazsnyito\\Garazsnyito.ino",
+              "RelativeToolTip": "Garazsnyito.ino",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAYAAAByDd\u002BUAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAYBSURBVEhLvVZZbFRVGP7OvXeWdrrvlLYMMJa6pA2yaIOYJmqDRovihgovEo2Y8OIDD/pAjL5JkBAfTAgSI4IrEaOgxqAoSNDQSgsEaQvdN7vNPnf3O7cQhBiDCJzknzNzzn/\u002B5fu//5zBTR2u6wo5az4fnlm7Fmtff8M3kEhW5Pl9C6d0vd5y3XxqUcdTu4rhUgQ0IWJ5Pt\u002BpBfn5rdW5OYMb1q83Ptm1C5ZlzlhqeW4NNm3ZEqKzptNT0y9M6vrytG0VOO5Ve7psKArcgKLFCgP\u002BXyN5\u002BTvKswLfvLVxY2z/nt1QW55fh9WvvqalLfuBo6Mjm/qTieVxwwzpti0M28a1iG7ZImWawaihzyVStwc1dSTYsLCzwHFs8dGZTkwZelVPLPFOXyL\u002BEGHULgR6XYYqhDM7lH2YaL24uKTkrHj7\u002BAnYrt1yfHzivahhFolrAvFfBsuarWmphuLCDY6DnWr4qdVIW9aT/YnUgxJGk6vXWwiz5hdi4IvevgPKuUQcMd0oSJimSFkWboQkTEvEDLPw7PffQUlZNpJcTDs2Uix4\u002BgoxZISugwznK/cuitwzqSN1M/\u002Bw79mmD6gqlLRNQ6aFDB3r8oB3yIEiFMzLz8O9lbPQXF2FpWWlKMvOYr1db1/qkWAoCgaxqLQE91dVoWl2JWoL8qGxL6RjzxZlxocN\u002BPzQDHrXKTILaUCO4kAAK8M1WFE1G7mKgMNDLgPoTafxZU8vfhwa9RwvYRArw3MQyQ1BpY4MMs3zB4dG8Pm58xjOZDx7Cts5Qx/gBaNZVCRZYJG3Fp0GmfYjNdV4dl4Y7T09OHi\u002BF3Hbwpy8PNwXmY\u002BX6hZApZE4I3751gVwGMS\u002BtjZ0R6M868M9NVVYNW8\u002BFNra/kcn9SxeBILEIaR\u002BH9SiVU8gqCjNMctqdGiolobX1c5H9\u002BAg3jx6DG002JWxcCoWReef46gvKkITM19aWgw9mcBW6hyamEAgO4T2eAJHhoZRSZjvmlWB0xNTGOJ5sNdCitoxOD62V5EoyuwujhrWKZvQHCAkE4EsNN9Si9W31WFJdQ3OGha2d3TAT1QKVAU7235HKw0uqQljfUMDHo1EkAoE8XX/IBTWbW4oSDClbaInZ78fikOPsldYJa4zR343DBM64VE1FYV6GuWpBArSKdAHklxPEp40dZKaBoVBZUm4UkmEqKOQjSYVddOESzgFHfORYFK0fdGh94Oz9Ncfi2GSBxsJSRbruYfRbu3sxrdj4yij8afnhqGn0phMJvE4MwrnhPDDyCjePdGOXV1dEIqKxpISJEiYnunpmcxkhtIH7amFj62CBtHMlmiUW0ldRy7zvZtULwkG\u002BHapKM7JQX1xMVqqKzGL0X928iSODQ\u002BjvqQYdWwdh20wzbYqZf2bqyqxrKgQx/r6cXBsDLpC66yhH6JjPJXcq7n0bMv7kzMRQ4qZ7h8YhJPRsbi8FBH2liXh5/oUSfLxwAB\u002BmpyGzZ4yTp9BU2UFVpBAFgNUaUcj4w8x0wODw4irhJxrghyxBTNkW4jwjvfhE2IzG/QV2pwZ7JkcPpY1zK4y6EeAJIoaBvrTGQxTySAxIFT2lIkKwlVNnSKfBpP1GiGJenQDcV8ALtvA60I6DShid1cstkbM2b4T9LtZd\u002Blwxp336rqyoIRJISFUOrG56rAGoGHBADxdGSEzEg51OMv3WsLrkkyylu6Fp0d\u002B0sfuc6nkGkVCyXfRg1RwliIzFNIYHTiEwSS7HBktf3vrF/SEDEo6IHSWPwCbeq5G09IR9y7Zk0ylLtcVRUZmWXH\u002B4SCVuPk3EaS4pPUluXz/anWkbfqIlTM4xVOw7ZOUmITnBokB22rPIjqKXLAts5WR/sZIeIOzia\u002BvuLTdXhbKPSyTU\u002BXl649EUqxNmi1yBwMoJubyifCw/5/C28TtZa235QayDvV9usdS9d4e2NGoHayt62ehR13bKSMpSqnsu\u002BLwfxQ3w/kEE9lGwuzt\u002B/CDWOKXIx5jPaZl37kIBQ\u002B3BLgSJr\u002BXcXURhX\u002BEr2nEKe1k5c\u002B01T391b50qvX4TCA3dwB/AX2O1HbieKYzAAAAAElFTkSuQmCC",
+              "WhenOpened": "2025-09-02T16:23:42.556Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
